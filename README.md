@@ -2,6 +2,8 @@
 
 Code, specifications and results for a series of preregistered activation-steering studies on whether an instruction removes the influence of a conflicting affect-associated representation in a language model, or only masks its expression.
 
+**Wider project:** this series is one part of an ongoing exploration of what happens to affect under constraint. For an overview and where to start reading, see [Computational Psychodynamics: A Checkpoint](https://statespacemind.substack.com/p/computational-psychodynamics-a-checkpoint).
+
 **Papers:**
 - Su, A. (2026). *Affect Under Constraint: Examining Expression and Persisting Influence in Language Models.* Synthesis of Studies 1–8, with an exploratory analysis of reasoning-trace length. [doi:10.5281/zenodo.24096561](https://doi.org/10.5281/zenodo.24096561) (all versions: [10.5281/zenodo.24095358](https://doi.org/10.5281/zenodo.24095358)); reviews on [aiXiv](https://aixiv.science/abs/aixiv.261110.000001).
 - Su, A. (2026). *Affect Under Constraint: Persistence of a Steered Affective Representation in Instruction-Tuned Language Models.* Preprint (Studies 1 and 2). [doi:10.5281/zenodo.23182205](https://doi.org/10.5281/zenodo.23182205)
